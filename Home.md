@@ -1,4 +1,4 @@
-译者教程：
+### 译者教程：
 
 1. [如何参与翻译](https://github.com/EugeneLiu/translationCSAPP/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E%E7%BF%BB%E8%AF%91)
 2. [参与校对的正确姿势](https://github.com/EugeneLiu/translationCSAPP/wiki/%E5%8F%82%E4%B8%8E%E6%A0%A1%E5%AF%B9%E7%9A%84%E6%AD%A3%E7%A1%AE%E5%A7%BF%E5%8A%BF)
