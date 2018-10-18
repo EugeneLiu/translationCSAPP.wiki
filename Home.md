@@ -57,9 +57,9 @@
 |        | 时间轴 | 英文校对 |                         中文校对                         |                       精校                       | 压制 | 发布 |
 | ------ | :----: | :------: | :------------------------------------------------------: | :----------------------------------------------: | :--: | :--: |
 | 1课时  | 已完成 |  已完成  |    已完成（ [@eggycat](https://github.com/EggyCat)）     | 已完成（[@eggycat](https://github.com/EggyCat)） |      |      |
-| 2课时  | 已完成 |  已完成  |                      已完成（严FL）                      | 进行中（[@eggycat](https://github.com/EggyCat)） |      |      |
+| 2课时  | 已完成 |  已完成  |                      已完成（严FL）                      | 已完成（[@Jinzhengxu](https://github.com/Jinzhengxu))|      |      |
 | 3课时  | 已完成 |  已完成  | 已完成（[@nukeexplode](https://github.com/nukeexplode)） |                                                  |      |      |
-| 4课时  | 已完成 |  已完成  |                     进行中（Milton）                     |                                                  |      |      |
+| 4课时  | 已完成 |  已完成  |                     已完成（[@sunlianqiang](https://github.com/sunlianqiang)）                     |                                                  |      |      |
 | 5课时  | 已完成 |  已完成  |    进行中（ [@eggycat](https://github.com/EggyCat)）     |                                                  |      |      |
 | 6课时  | 已完成 |  已完成  |                       进行中（🌚）                        |                                                  |      |      |
 | 7课时  | 已完成 |  已完成  | 已完成（[@ivylijingru](https://github.com/ivylijingru)） |                                                  |      |      |
